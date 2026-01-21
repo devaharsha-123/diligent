@@ -1,22 +1,27 @@
-# Digilent – Rule-Based Personal Assistant
+# Diligent – Personal AI Assistant (Jarvis Prototype)
 
 ## Overview
-This project is a simple rule-based personal assistant built using Python and Flask.
-All functionality is implemented using Jupyter notebooks.
+This project is a prototype of a personal AI assistant designed for an enterprise SaaS environment.
+The system is architected to support a self-hosted Large Language Model (LLM) and vector-based
+knowledge retrieval.
 
-## Files
-- setup.ipynb – Environment setup and checks
-- knowledge_base.ipynb – Knowledge base and retrieval logic
-- backend.ipynb – Flask backend API
-- frontend.ipynb – Client notebook to test the API
+Due to time constraints of the written exercise, a rule-based implementation is used to
+demonstrate end-to-end functionality, API design, and retrieval flow.
 
-## How to Run
-1. Open `backend.ipynb`
-2. Run all cells and start the server using the last cell
-3. Open `frontend.ipynb`
-4. Run the client cells to test the API
+## Intended Architecture
+- LLM: Self-hosted model (e.g., LLaMA)
+- Knowledge Retrieval: Vector database (e.g., Pinecone / FAISS)
+- Backend: Flask API
+- Frontend: Chat-style client
+- Storage: Embedded knowledge base with semantic retrieval
 
-## Notes
-- This is a rule-based system (no AI or external APIs used)
-- Backend must be running while testing the frontend
-# diligent
+## Current Implementation
+- Backend API using Flask
+- Knowledge base with structured retrieval logic
+- Frontend client to simulate conversational interaction
+- Modular design to easily integrate LLMs and vector databases
+
+## How It Would Scale
+- Replace rule engine with LLM inference
+- Store embeddings in a vector database
+- Use semantic similarity for context-aware responses
