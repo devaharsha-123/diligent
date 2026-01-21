@@ -19,3 +19,4 @@ All functionality is implemented using Jupyter notebooks.
 ## Notes
 - This is a rule-based system (no AI or external APIs used)
 - Backend must be running while testing the frontend
+# diligent
